@@ -36,6 +36,6 @@
 可以多注意dataloader的效率，或许num_workers修改就可以加速不少；
 
 参考资料: 
-ML Code Completeness Checklist [https://medium.com/paperswithcode/ml-code-completeness-checklist-e9127b168501]
-Improving Reproducibility in Machine Learning Research [https://arxiv.org/pdf/2003.12206.pdf]
-ML Reproducibility Challenge [https://paperswithcode.com/rc2021](https://link.zhihu.com/?target=https%3A//paperswithcode.com/rc2021)
+[ML Code Completeness Checklist] (https://medium.com/paperswithcode/ml-code-completeness-checklist-e9127b168501)
+[Improving Reproducibility in Machine Learning Research] (https://arxiv.org/pdf/2003.12206.pdf)
+[ML Reproducibility Challenge] (https://paperswithcode.com/rc2021)
