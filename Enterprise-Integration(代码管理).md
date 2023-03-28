@@ -35,7 +35,7 @@
 
 可以多注意dataloader的效率，或许num_workers修改就可以加速不少；
 
-参考资料/Refference: 
+参考资料/Reference: 
 
 [ML Code Completeness Checklist](https://medium.com/paperswithcode/ml-code-completeness-checklist-e9127b168501)
 
